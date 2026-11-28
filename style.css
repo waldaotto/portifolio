@@ -178,3 +178,51 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; }
 }
 .contact-main:hover { color: var(--amber); }
 .social { display: flex; gap: 16px; margin-top: 18px; justify-self: center; }
+/* Hover dos cards de projeto */
+.project {
+    position: relative;
+    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.project-img { transition: transform .6s ease; }
+.project h3 { transition: color .3s ease; }
+
+/* barra de destaque que cresce na base do card */
+.project::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    height: 3px; width: 100%;
+    background: var(--amber);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .4s ease;
+}
+
+.project:not(.project-soon):hover,
+.project:not(.project-soon):focus-within {
+    transform: translateY(-6px);
+    border-color: var(--amber);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, .45), 0 0 0 4px var(--amberc);
+}
+.project:not(.project-soon):hover::after,
+.project:not(.project-soon):focus-within::after { transform: scaleX(1); }
+
+.project:hover .project-img { transform: scale(1.06); }
+.project:not(.project-soon):hover h3 { color: var(--lime); }
+
+/* o link ganha uma seta que desliza */
+.project .link { transition: color .2s, border-color .2s, padding-right .3s ease; position: relative; }
+.project .link::after {
+    content: "→";
+    position: absolute;
+    right: 0; top: 0;
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+.project:hover .link { padding-right: 22px; }
+.project:hover .link::after { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+    .project:hover { transform: none; }
+    .project:hover .project-img { transform: none; }
+}
