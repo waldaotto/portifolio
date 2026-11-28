@@ -1,28 +1,11 @@
-function nav(){
-    const nav = document.getElementById("nav");
+const nav = document.getElementById("nav");
+const btn = document.getElementById("btn-menu");
 
-    const temClasse = nav.classList.contains('open');
-    if (temClasse){
-
-        nav.classList.toggle('open');
-
-        let botao = document.getElementById('btn-menu');
-        botao.innerHTML = `<i class="fa fa-bars" aria-hidden="true">`;
-
-        let header = document.getElementById("header");
-        header.classList.toggle('open');
-    }
-    else{
-        nav.classList.add('open');
-        let botao = document.getElementById('btn-menu');
-        botao.innerHTML = "X";
-
-        let header = document.getElementById("header");
-        header.classList.add('open');
-    }
-    
+function setMenu(open) {
+    nav.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", String(open));
+    btn.querySelector("i").className = open ? "fa fa-times" : "fa fa-bars";
 }
 
-function portifolioWeb(){
-    window.open("https://waldaotto.github.io/portifolio/", "_blank");
-}
+btn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setMenu(false)));
