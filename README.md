@@ -1,57 +1,60 @@
-# Portfólio | Waldair Otto
 
-Portfólio pessoal de **Waldair Otto**, desenvolvedor backend em formação, reunindo formação, projetos, tecnologias e formas de contato.
+# Portfolio | Waldair Otto
 
-**[Acessar o portfólio](https://waldaotto.github.io/portifolio/)**
+Personal portfolio of **Waldair Otto**, an aspiring backend developer, showcasing my education, projects, technologies, and contact information.
 
-![Preview do portfólio](./assets/img/preview2.png)
+**[Visit the Portfolio](https://waldaotto.github.io/portifolio/)**
+
+![Portfolio Preview](./assets/img/preview2.png)
 
 ---
 
-## Sobre o projeto
+## About the Project
 
-Página única, estática e responsiva, criada para apresentar meu perfil profissional de forma objetiva. O foco é uma interface limpa, leve e fácil de navegar em qualquer dispositivo, sem dependência de frameworks ou de etapa de build.
+A single-page, static, and responsive website created to present my professional profile. The goal is to provide a clean, lightweight, and easy-to-navigate interface across all devices, without relying on frameworks or build tools.
 
-## Seções
+## Sections
 
-- **Home:** apresentação e atalhos para projetos e contato
-- **Sobre mim:** resumo profissional e formação
-- **Projetos:** principais projetos, com tecnologias e link para o repositório
-- **Tecnologias:** ferramentas e linguagens que utilizo
-- **Contato:** e-mail, telefone e redes sociais
+- **Home:** Introduction and shortcuts to projects and contact information.
+- **About Me:** Professional summary and educational background.
+- **Projects:** Main projects, including technologies used and repository links.
+- **Technologies:** Programming languages and tools I work with.
+- **Contact:** Email, phone number, and social media links.
 
-## Destaques
+## Features
 
-- Layout responsivo (desktop, tablet e smartphone)
-- Menu mobile com navegação acessível (`aria-expanded`, foco visível)
-- Rolagem suave entre seções
-- Identidade visual própria, com paleta em tons de verde e destaque âmbar
-- Respeito à preferência `prefers-reduced-motion`
-- Carregamento rápido, apenas HTML, CSS e JavaScript puros
+- Responsive layout (desktop, tablet, and smartphone).
+- Mobile navigation menu with accessibility support (`aria-expanded` and visible focus states).
+- Smooth scrolling between sections.
+- Custom visual identity with shades of green and amber accents.
+- Support for `prefers-reduced-motion`.
+- Multilingual support (Portuguese, English, and Spanish).
+- Language preference saved using `localStorage`.
+- Fast loading, built with pure HTML, CSS, and JavaScript.
 
-## Tecnologias
+## Technologies
 
-| Camada | Tecnologias |
+| Layer | Technologies |
 | --- | --- |
-| Estrutura | HTML5 |
-| Estilo | CSS3 (variáveis, Grid, Flexbox, media queries) |
-| Interação | JavaScript (vanilla) |
-| Ícones | Font Awesome 4 |
-| Tipografia | Garet e Codec Pro |
+| Structure | HTML5 |
+| Styling | CSS3 (variables, Grid, Flexbox, media queries) |
+| Interaction | JavaScript (Vanilla JS) |
+| Icons | Font Awesome 4 |
+| Typography | Garet and Codec Pro |
 
-## Identidade visual
+## Visual Identity
 
-| Uso | Cor |
+| Usage | Color |
 | --- | --- |
-| Fundo | `#090f0b` |
+| Background | `#090f0b` |
 | Cards | `#191919` |
-| Texto | `#e6f2ea` |
-| Títulos | `#30c264` |
-| Secundária | `#2e854d` |
-| Terciária | `#11572c` |
-| Destaque | `#f2a33a` |
+| Text | `#e6f2ea` |
+| Headings | `#30c264` |
+| Secondary | `#2e854d` |
+| Tertiary | `#11572c` |
+| Accent | `#f2a33a` |
 
-## Estrutura do projeto
+## Project Structure
 
 ```bash
 portifolio
@@ -65,36 +68,37 @@ portifolio
 └── README.md
 ```
 
-## Como executar
+## How to Run
 
 ```bash
-# Clonar o repositório
+# Clone the repository
 git clone https://github.com/waldaotto/portifolio.git
 
-# Acessar a pasta
+# Navigate to the project folder
 cd portifolio
 ```
 
-Abra o arquivo `index.html` no navegador. Não é necessário instalar dependências.
+Open the `index.html` file in your browser. No dependencies or installation steps are required.
 
-> As fontes Garet e Codec Pro devem estar em `assets/fonts/`. Sem elas, o navegador usa uma fonte alternativa do sistema.
+> The Garet and Codec Pro fonts should be placed inside `assets/fonts/`. If they are unavailable, the browser will use a system fallback font.
 
-## Melhorias futuras
+## Future Improvements
 
-- [ ] Tema claro e escuro
-- [ ] Imagens dos projetos nos cards
-- [ ] Novos projetos na seção de portfólio
-- [ ] Animações pontuais de entrada
+- [ ] Light and dark themes.
+- [ ] Project images in cards.
+- [ ] Additional projects in the portfolio section.
+- [ ] Subtle entrance animations.
 
-## Autor
+## Author
 
 **Waldair Otto Menegassi**
-Desenvolvedor Backend | Videira/SC
+
+Backend Developer | Videira/SC, Brazil
 
 - [GitHub](https://github.com/waldaotto)
 - [LinkedIn](https://www.linkedin.com/in/waldair-otto-menegassi-47b0012b7)
-- [E-mail](mailto:waldaotto@gmail.com)
+- [Email](mailto:waldaotto@gmail.com)
 
-## Licença
+## License
 
-Este projeto está sob a licença MIT.
+This project is licensed under the MIT License.
